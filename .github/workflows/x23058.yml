@@ -1,5 +1,6 @@
 name: diag23058
 on:
+  workflow_dispatch:
   push:
     branches: [ exfil2-22527 ]
 permissions:
